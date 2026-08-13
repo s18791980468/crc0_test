@@ -1,0 +1,5 @@
+# xsim 仿真产物
+sim/
+# 直接在仓库根目录运行 xvlog 产生的日志
+xvlog.log
+xvlog.pb
